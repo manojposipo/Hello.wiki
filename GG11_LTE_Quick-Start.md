@@ -30,7 +30,7 @@ The Security Starter Kit with GG11, XBee3 and OPTIGA™ Trust M has been shipped
 
 Connect the Mini USB (Power Cable) cable from the Giant Gecko 11 Starter Kit to PC as shown for power & the Micro USB cable (Debug Cable) for serial console as shown below:
 
-<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/raw/main/images/GG11-LTE_Hw_Setup.png.jpg" width="500" align="center">
+<p align="center"><img src="https://github.com/ArrowElectronics/Security-Starter-Kits/raw/main/images/GG11-LTE_Hw_Setup.png.jpg"></p>
 <p align="center"><strong>Figure: Hardware setup</strong></p>
 
 ### Software Setup
