@@ -9,17 +9,17 @@ Arrow has worked closely with several technology suppliers to create a set of so
 - Two gateway/edge compute kits with the Infineon OPTIGA™ TPM 2.0 and
   - Arrow 96Boards SBC with the STM32MP157 MPU
   - Arrow 96Boards SBC with the i.MX 8X application processor
-
- <img src="https://github.com/ArrowElectronics/Security-Starter-Kits/raw/main/images/STM32MP1.png" width="350" >
-<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/raw/main/images/AI_ML_Frontview.png" width="350">
+<p align="center">
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/raw/main/images/STM32MP1.png" width="250" >
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/raw/main/images/AI_ML_Frontview.png" width="250"></p>
 
 
 - Two wireless end node kits with the Infineon OPTIGA™ Trust M and
   - ST Micro STM32WB55 for BLE and Bluetooth® 5 solutions
   - Silicon Labs Giant Gecko 11 and XBee3 module for LTE-M solution
-
-<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/raw/main/images/Part%20Number%20STM32WB55-SSK1.png" width="350" >
-<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/raw/main/images/Part%20Number%20GG11-LTE-M-SSK1.png" width="350" >
+<p align="center">
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/raw/main/images/Part%20Number%20STM32WB55-SSK1.png" width="250" >
+<img src="https://github.com/ArrowElectronics/Security-Starter-Kits/raw/main/images/Part%20Number%20GG11-LTE-M-SSK1.png" width="250" ></p>
 
 
 ## Security Features Supported by the Arrow Security Starter Kits
