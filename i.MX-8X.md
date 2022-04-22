@@ -4,7 +4,7 @@ The NXP i.MX 8X processor has a quad-core 64-bit Arm® Cortex® A35, dedicated G
 
 <p align="center"><img src="https://github.com/ArrowElectronics/Security-Starter-Kits/raw/main/images/ai_ml.png"></p>
 
-<p align="center">**i.MX 8X**</p>
+<p align="center"><strong>i.MX 8X</strong></p>
 
 ## Next Steps
 
