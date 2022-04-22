@@ -18,7 +18,7 @@ Below are the list of Hardware to enable the demonstration of the FreeRTOS runni
   - Micro USB cable (required for power and communication with the Host PC
 - HOST PC - Linux or Windows system
 
-![Img](https://github.com/ArrowElectronics/Security-Starter-Kits/raw/main/images/GG11-LTE_Hw_Architecture.png)
+<p align="center"><img src="https://github.com/ArrowElectronics/Security-Starter-Kits/raw/main/images/GG11-LTE_Hw_Architecture.png"></p>
 
 <p align="center"><strong>Figure: Hardware Architecture</strong></p>
 
