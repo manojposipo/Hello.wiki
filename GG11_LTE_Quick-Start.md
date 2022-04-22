@@ -164,7 +164,7 @@ Note: For more details about all above functionalities, please refer the followi
 - Security Starter Kit Cloud Connect Users Guide.docx
 ### [Return to Top](#Introduction)
 
-### [Return to the Parent page](#Home)
+### [Return to the Parent page](https://github.com/manojposipo/Hello/wiki)
 
 
 
